@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Consent Gap Form - Sample</title>
+  <style>
+    body { font-family: sans-serif; max-width: 500px; margin: 40px auto; padding: 20px; line-height: 1.5; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input[type="text"], input[type="email"] { width: 100%; padding: 8px; box-sizing: border-box; }
+    button { background: #2563eb; color: #fff; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h2>Subscribe to Updates</h2>
+  <!-- No consent checkbox, no affirmative action, no consent wording -->
+  <form id="subscribe-form" action="/subscribe" method="POST">
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="John Doe">
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="john@example.com">
+    </div>
+
+    <!-- Pre-ticked checkbox or no consent at all -->
+    <div style="margin: 15px 0;">
+      <input type="checkbox" id="terms" name="terms" checked>
+      <label for="terms" style="display:inline; font-weight:normal;">By clicking Submit, you agree to our Terms.</label>
+    </div>
+
+    <button type="submit">Subscribe Now</button>
+  </form>
+</body>
+</html>

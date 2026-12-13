@@ -1,0 +1,39 @@
+# Rules for Consent Engine Evaluation
+version: "1.0"
+category: "consent"
+
+checks:
+  - id: "consent_mechanism_detected"
+    title: "Consent Mechanism"
+    description: "Evaluates whether any affirmative consent control (e.g. checkbox, toggle, explicit opt-in) is present on the form."
+    points: 25
+    failure_status: "potential_gap"
+    recommendation: "Provide a clear, unbundled consent mechanism before collecting personal data."
+
+  - id: "affirmative_action"
+    title: "Affirmative Opt-In Action"
+    description: "Ensures consent checkboxes are NOT pre-ticked."
+    points: 25
+    failure_status: "potential_gap"
+    recommendation: "Ensure consent checkboxes require affirmative, deliberate action from the user and are not pre-selected."
+
+  - id: "consent_wording_clarity"
+    title: "Consent Wording and Scope"
+    description: "Checks if consent language is clear, unambiguous, and easily readable."
+    points: 20
+    failure_status: "potential_gap"
+    recommendation: "Use clear, plain language specifying what data processing activities the user is agreeing to."
+
+  - id: "purpose_disclosure"
+    title: "Purpose Disclosure with Consent"
+    description: "Verifies that the specific purpose of data collection is stated alongside the consent request."
+    points: 15
+    failure_status: "potential_gap"
+    recommendation: "Specify the exact purpose for which each category of personal data is gathered."
+
+  - id: "withdrawal_information"
+    title: "Consent Withdrawal Notice"
+    description: "Checks if information regarding how to withdraw consent is accessible or stated."
+    points: 15
+    failure_status: "unable_to_determine"
+    recommendation: "Inform data principals of their right to withdraw consent with comparable ease to granting it."

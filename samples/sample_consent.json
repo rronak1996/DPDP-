@@ -1,0 +1,22 @@
+{
+  "user_id": "usr_sample_123",
+  "data_principal": {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+91-9876543210"
+  },
+  "consent_items": [
+    {
+      "purpose_id": "account_management",
+      "purpose_description": "Managing user account and authentication",
+      "status": "granted",
+      "timestamp": "2026-09-26T11:40:00Z"
+    },
+    {
+      "purpose_id": "promotional_communications",
+      "purpose_description": "Sending newsletter and promotional updates",
+      "status": "denied",
+      "timestamp": "2026-09-26T11:40:00Z"
+    }
+  ]
+}

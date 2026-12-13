@@ -1,0 +1,25 @@
+# Rules for Retention Engine Evaluation
+version: "1.0"
+category: "retention"
+
+checks:
+  - id: "retention_statement_exists"
+    title: "Retention Information Availability"
+    description: "Evaluates whether any retention disclosure exists in page text or linked privacy notice."
+    points: 30
+    failure_status: "potential_gap"
+    recommendation: "Provide information regarding how long personal data will be stored or criteria used to determine duration."
+
+  - id: "explicit_period_specified"
+    title: "Explicit Retention Period or Event"
+    description: "Checks whether a defined duration (e.g. '12 months', 'until account closure') is identified."
+    points: 50
+    failure_status: "potential_gap"
+    recommendation: "Define a concrete retention timeline or objective criteria for data deletion/anonymization."
+
+  - id: "non_vague_retention"
+    title: "Specificity of Retention Criteria"
+    description: "Penalizes indeterminate phrases such as 'as long as necessary' without qualifying criteria."
+    points: 20
+    failure_status: "potential_gap"
+    recommendation: "Clarify ambiguous retention phrases by specifying business or statutory retention triggers."

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Compliant Registration Form - Sample</title>
+  <style>
+    body { font-family: sans-serif; max-width: 500px; margin: 40px auto; padding: 20px; line-height: 1.5; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input[type="text"], input[type="email"], input[type="password"] { width: 100%; padding: 8px; box-sizing: border-box; }
+    .checkbox-group { display: flex; align-items: flex-start; gap: 8px; margin-top: 15px; }
+    .privacy-notice { background: #f4f6f8; border-left: 4px solid #2563eb; padding: 12px; margin: 20px 0; font-size: 0.9em; }
+    button { background: #2563eb; color: #fff; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; font-size: 1rem; }
+  </style>
+</head>
+<body>
+  <h2>Create Account</h2>
+  <p>Purpose of Collection: We collect your name and email address exclusively to create and manage your service account.</p>
+
+  <form id="signup-form" action="/register" method="POST">
+    <div class="form-group">
+      <label for="full_name">Full Name</label>
+      <input type="text" id="full_name" name="full_name" required placeholder="e.g. Jane Doe">
+    </div>
+
+    <div class="form-group">
+      <label for="email">Work Email</label>
+      <input type="email" id="email" name="email" required placeholder="jane@example.com">
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+    </div>
+
+    <div class="privacy-notice">
+      <strong>Data Retention Policy:</strong> We retain your personal data for 12 months following account deletion or inactivity, after which all personal records are securely purged.
+      <br><br>
+      You may withdraw your consent at any time via your account settings page or by contacting privacy@example.com.
+    </div>
+
+    <div class="checkbox-group">
+      <input type="checkbox" id="consent_checkbox" name="consent" value="agreed" required>
+      <label for="consent_checkbox" style="font-weight: normal;">
+        I explicitly consent to the collection and processing of my name and email address for account creation and service delivery as detailed in our <a href="/privacy-policy">Privacy Policy</a>.
+      </label>
+    </div>
+
+    <br>
+    <button type="submit">Complete Registration</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Retention Gap Form - Sample</title>
+  <style>
+    body { font-family: sans-serif; max-width: 500px; margin: 40px auto; padding: 20px; line-height: 1.5; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input[type="text"], input[type="email"] { width: 100%; padding: 8px; box-sizing: border-box; }
+    button { background: #2563eb; color: #fff; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h2>Contact Sales</h2>
+  <p>Purpose: To schedule a demo of our software platform.</p>
+
+  <form id="contact-form" action="/contact" method="POST">
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Work Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <!-- Vague retention statement -->
+    <p style="font-size: 0.85em; color: #666;">
+      Data Retention: We retain your submitted personal information as long as necessary for business, legal, and operational purposes at our sole discretion.
+    </p>
+
+    <div style="margin: 15px 0;">
+      <input type="checkbox" id="consent" name="consent" required>
+      <label for="consent" style="display:inline; font-weight:normal;">I consent to being contacted by sales.</label>
+    </div>
+
+    <button type="submit">Submit Request</button>
+  </form>
+</body>
+</html>

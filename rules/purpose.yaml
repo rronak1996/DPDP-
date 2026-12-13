@@ -1,0 +1,25 @@
+# Rules for Purpose Limitation Engine Evaluation
+version: "1.0"
+category: "purpose_limitation"
+
+checks:
+  - id: "declared_purpose_present"
+    title: "Declared Purpose"
+    description: "Evaluates whether an explicit processing purpose is declared on the form or linked privacy policy."
+    points: 40
+    failure_status: "potential_gap"
+    recommendation: "Clearly declare the specific purpose for data collection at or before the point of collection."
+
+  - id: "field_necessity_alignment"
+    title: "Data Minimization and Proportionality"
+    description: "Checks whether requested fields (e.g. government ID, location, financials) appear reasonably connected to the declared purpose."
+    points: 40
+    failure_status: "potential_gap"
+    recommendation: "Limit personal data collection strictly to what is necessary for the specified purpose."
+
+  - id: "purpose_vagueness_check"
+    title: "Clarity of Purpose"
+    description: "Flags catch-all or vague statements like 'to improve our services and other related business purposes'."
+    points: 20
+    failure_status: "potential_gap"
+    recommendation: "Avoid overly broad or ambiguous purpose descriptions; specify granular use cases."
